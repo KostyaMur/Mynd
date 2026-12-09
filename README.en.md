@@ -1,15 +1,15 @@
 [Русский](README.md) | [English](README.en.md) | [简体中文](README.zh-CN.md)
 
-<h1 align="center">MonkeyFields</h1>
+<h1 align="center">Mynd</h1>
 
 <p align="center">
 A free, portable Windows application for organizing files of any format on a single infinite canvas.
   Instead of juggling multiple folders and open windows, see your entire project in one workspace.
 </p>
 
-<img width="1128" height="572" alt="Scr_03" src="https://github.com/user-attachments/assets/67d99ba3-f63e-442a-b1a5-26258ac05f4a" />
+<img width="1128" height="572" alt="728600118-67d99ba3-f63e-442a-b1a5-26258ac05f4a" src="https://github.com/user-attachments/assets/ad826ac1-fd6e-455b-ac03-f82acff8fc8e" />
 
-## MonkeyFields features:
+## Mynd features:
 
 - `Local workspace`. No registration or cloud storage required. Your projects stay on your computer.
 
@@ -61,15 +61,15 @@ A free, portable Windows application for organizing files of any format on a sin
 
 - For a more complete list of features, see the `Getting Started` window in the application.
 
-## Download MonkeyFields
+## Download Mynd
 
 Free to download and use. No installation required.
 
 Version 0.9.0 Beta
 
-**[Download MonkeyFields for Windows](https://github.com/KostyaMur/MonkeyFields/releases/download/v0.9.0-beta.1/MonkeyFields_0.9.0_Beta_Windows_x64_portable.zip)**
+**[Download Mynd for Windows](https://github.com/KostyaMur/MonkeyFields/releases/download/v0.9.0-beta.1/MonkeyFields_0.9.0_Beta_Windows_x64_portable.zip)**
 
-**Getting started:** Extract the ZIP archive and run MonkeyFields.exe.
+**Getting started:** Extract the ZIP archive and run Mynd.exe.
 
 > [!IMPORTANT]
 > Please note: this is a pre-release version. Compatibility has not been tested across all Windows configurations, so you may encounter bugs.
