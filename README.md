@@ -1,6 +1,6 @@
 [Русский](README.md) | [English](README.en.md) | [简体中文](README.zh-CN.md)
 
-<h1 align="center">Mynd</h1>
+<h1 align="center">MYND</h1>
 
 <p align="center">
 Бесплатная портативная программа для Windows, позволяющая организовать файлы любых форматов на одном бесконечном холсте.
