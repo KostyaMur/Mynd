@@ -1,15 +1,16 @@
 [Русский](README.md) | [English](README.en.md) | [简体中文](README.zh-CN.md)
 
-<h1 align="center">MonkeyFields</h1>
+<h1 align="center">MYND</h1>
 
 <p align="center">
 一款免费、免安装的 Windows 应用程序，可在同一个无限画布上整理任意格式的文件。
   无需在众多文件夹和窗口之间来回切换，在一个工作空间中即可纵览整个项目。
 </p>
 
-<img width="1128" height="572" alt="Scr_03" src="https://github.com/user-attachments/assets/67d99ba3-f63e-442a-b1a5-26258ac05f4a" />
+<img width="1128" height="572" alt="728600118-67d99ba3-f63e-442a-b1a5-26258ac05f4a" src="https://github.com/user-attachments/assets/ad826ac1-fd6e-455b-ac03-f82acff8fc8e" />
 
-## MonkeyFields 功能特点
+
+## Mynd 功能特点
 
 - `本地运行`。无需注册账号，也无需使用云存储。您的项目保存在自己的电脑上。
 
@@ -61,15 +62,15 @@
 
 - 更多功能请参阅应用程序中的 `使用指南` 窗口。
 
-## 下载 MonkeyFields
+## 下载 Mynd
 
 免费下载和使用，无需安装。
 
 版本：0.9.0 Beta
 
-**[下载 Windows 版 MonkeyFields](https://github.com/KostyaMur/MonkeyFields/releases/download/v0.9.0-beta.1/MonkeyFields_0.9.0_Beta_Windows_x64_portable.zip)**
+**[下载 Windows 版 Mynd](https://github.com/KostyaMur/MonkeyFields/releases/download/v0.9.0-beta.1/MonkeyFields_0.9.0_Beta_Windows_x64_portable.zip)**
 
-**使用方法：** 解压 ZIP 压缩包，然后运行 MonkeyFields.exe。
+**使用方法：** 解压 ZIP 压缩包，然后运行 Mynd.exe。
 
 > [!IMPORTANT]
 > 请注意：这是一个预发布版本，尚未在所有 Windows 系统配置上进行兼容性测试，因此可能存在问题。
