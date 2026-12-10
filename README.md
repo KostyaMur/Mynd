@@ -66,7 +66,7 @@
 
 Распространяется бесплатно и не требует установки.
 
-Версия 0.9.0 Beta
+Версия 0.9.1 Beta
 
 **[Скачать Mynd для Windows](https://github.com/KostyaMur/Mynd/releases/download/v0.9.1-beta.1/Mynd_0.9.1_Beta_Windows_x64_portable.zip)**
 
