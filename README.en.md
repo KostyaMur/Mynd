@@ -65,7 +65,7 @@ A free, portable Windows application for organizing files of any format on a sin
 
 Free to download and use. No installation required.
 
-Version 0.9.0 Beta
+Version 0.9.1 Beta
 
 **[Download Mynd for Windows](https://github.com/KostyaMur/Mynd/releases/download/v0.9.1-beta.1/Mynd_0.9.1_Beta_Windows_x64_portable.zip)**
 
