@@ -7,7 +7,7 @@ A free, portable Windows application for organizing files of any format on a sin
   Instead of juggling multiple folders and open windows, see your entire project in one workspace.
 </p>
 
-<img width="1128" height="572" alt="728600118-67d99ba3-f63e-442a-b1a5-26258ac05f4a" src="https://github.com/user-attachments/assets/ad826ac1-fd6e-455b-ac03-f82acff8fc8e" />
+<img width="1128" height="572" alt="Scr_4" src="https://github.com/user-attachments/assets/74c67efb-8d0b-420c-be45-4f65f52f7ced" />
 
 ## Mynd features:
 
@@ -67,9 +67,14 @@ Free to download and use. No installation required.
 
 Version 0.9.0 Beta
 
-**[Download Mynd for Windows](https://github.com/KostyaMur/MonkeyFields/releases/download/v0.9.0-beta.1/MonkeyFields_0.9.0_Beta_Windows_x64_portable.zip)**
+**[Download Mynd for Windows](https://github.com/KostyaMur/Mynd/releases/download/v0.9.1-beta.1/Mynd_0.9.1_Beta_Windows_x64_portable.zip)**
 
 **Getting started:** Extract the ZIP archive and run Mynd.exe.
+
+> [!NOTE]
+> The application is not digitally signed, so Windows SmartScreen may display a warning on first launch.
+> 
+> Ghostscript may be required to fully preview certain AI and EPS files. You can install and configure it using the `Ghostscript...` button in the application settings.
 
 > [!IMPORTANT]
 > Please note: this is a pre-release version. Compatibility has not been tested across all Windows configurations, so you may encounter bugs.
