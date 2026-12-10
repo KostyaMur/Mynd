@@ -66,7 +66,7 @@
 
 免费下载和使用，无需安装。
 
-版本：0.9.0 Beta
+版本：0.9.1 Beta
 
 **[下载 Windows 版 Mynd](https://github.com/KostyaMur/Mynd/releases/download/v0.9.1-beta.1/Mynd_0.9.1_Beta_Windows_x64_portable.zip)**
 
