@@ -7,7 +7,7 @@
   Вместо множества папок и открытых окон — единое пространство, в котором можно увидеть весь проект целиком.
 </p>
 
-<img width="1128" height="572" alt="728600118-67d99ba3-f63e-442a-b1a5-26258ac05f4a" src="https://github.com/user-attachments/assets/ad826ac1-fd6e-455b-ac03-f82acff8fc8e" />
+<img width="1128" height="572" alt="Scr_4" src="https://github.com/user-attachments/assets/74c67efb-8d0b-420c-be45-4f65f52f7ced" />
 
 ## Особенности Mynd:
 
@@ -68,9 +68,14 @@
 
 Версия 0.9.0 Beta
 
-**[Скачать Mynd для Windows](https://github.com/KostyaMur/MonkeyFields/releases/download/v0.9.0-beta.1/MonkeyFields_0.9.0_Beta_Windows_x64_portable.zip)**
+**[Скачать Mynd для Windows](https://github.com/KostyaMur/Mynd/releases/download/v0.9.1-beta.1/Mynd_0.9.1_Beta_Windows_x64_portable.zip)**
 
 **Установка:** Распакуйте ZIP-архив и запустите Mynd.exe.
+
+> [!NOTE]
+> Программа не имеет цифровой подписи, поэтому при первом запуске Windows SmartScreen может отобразить предупреждение.
+
+> Для полноценного предпросмотра некоторых файлов AI и EPS может потребоваться Ghostscript. Установить и подключить его можно через кнопку `Ghostscript...` в настройках программы.
 
 > [!IMPORTANT]
 > Обратите внимание: это предварительная версия программы. Совместимость проверена не со всеми конфигурациями Windows, поэтому возможны ошибки.
