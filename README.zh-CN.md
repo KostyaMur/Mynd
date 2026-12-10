@@ -7,7 +7,7 @@
   无需在众多文件夹和窗口之间来回切换，在一个工作空间中即可纵览整个项目。
 </p>
 
-<img width="1128" height="572" alt="728600118-67d99ba3-f63e-442a-b1a5-26258ac05f4a" src="https://github.com/user-attachments/assets/ad826ac1-fd6e-455b-ac03-f82acff8fc8e" />
+<img width="1128" height="572" alt="Scr_4" src="https://github.com/user-attachments/assets/74c67efb-8d0b-420c-be45-4f65f52f7ced" />
 
 
 ## Mynd 功能特点
@@ -68,9 +68,14 @@
 
 版本：0.9.0 Beta
 
-**[下载 Windows 版 Mynd](https://github.com/KostyaMur/MonkeyFields/releases/download/v0.9.0-beta.1/MonkeyFields_0.9.0_Beta_Windows_x64_portable.zip)**
+**[下载 Windows 版 Mynd](https://github.com/KostyaMur/Mynd/releases/download/v0.9.1-beta.1/Mynd_0.9.1_Beta_Windows_x64_portable.zip)**
 
 **使用方法：** 解压 ZIP 压缩包，然后运行 Mynd.exe。
+
+> [!NOTE]
+> 本程序未进行数字签名，因此首次启动时 Windows SmartScreen 可能会显示安全警告。
+> 
+> 完整预览某些 AI 和 EPS 文件可能需要 Ghostscript。您可以通过程序设置中的 `Ghostscript...` 按钮进行安装和配置。
 
 > [!IMPORTANT]
 > 请注意：这是一个预发布版本，尚未在所有 Windows 系统配置上进行兼容性测试，因此可能存在问题。
